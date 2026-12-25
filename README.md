@@ -6,7 +6,7 @@ Program kurulum dosyası ve APK burada değildir.
 | Dosya | Ne |
 | --- | --- |
 | `index.json` | Son paketin sürümü, dosya adı ve SHA-256 özeti |
-| `turkce_siteler-10.zip` | Site paketi (her modül bir site altyapısı ve siteleri) |
+| `turkce_siteler-11.zip` | Site paketi (her modül bir site altyapısı ve siteleri) |
 
 Mihon'daki uzantı deposu gibi çalışır: siteler değişince programı değil yalnız bu paketi güncellemek yeter.
 
@@ -20,4 +20,4 @@ Uygulamalardaki depo adresi:
 https://raw.githubusercontent.com/winst06/alican-manga-eklenti/main/index.json
 ```
 
-Şu anki paket: **sürüm 10** (123 site, 20 altyapı).
+Şu anki paket: **sürüm 11** (124 site, 21 altyapı).
